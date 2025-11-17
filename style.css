@@ -44,6 +44,11 @@ a {
     font-weight: bold;
 }
 
+iframe {
+    overflow: auto;
+    border: 5px;
+}
+
 .subhead {
     color: black;
     font-size: 25px;
